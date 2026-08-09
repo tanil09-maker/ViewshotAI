@@ -1,93 +1,220 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2685.5">
-  <style type="text/css">
-    body {background-color: #0d0e12}
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 20.0px '.Apple Color Emoji UI'; color: #bcc0dd; -webkit-text-stroke: #bcc0dd}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 22.0px 'Helvetica Neue'; color: #ffffff; -webkit-text-stroke: #ffffff}
-    p.p4 {margin: 0.0px 0.0px 36.0px 0.0px; font: 13.0px 'Helvetica Neue'; color: #585e6d; -webkit-text-stroke: #585e6d}
-    p.p5 {margin: 0.0px 0.0px 14.0px 0.0px; font: 15.0px 'Helvetica Neue'; color: #bcc0dd; -webkit-text-stroke: #bcc0dd}
-    p.p7 {margin: 0.0px 0.0px 14.0px 0.0px; font: 15.0px 'Helvetica Neue'; color: #dbddec; -webkit-text-stroke: #dbddec}
-    p.p8 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px 'Helvetica Neue'; color: #bcc0dd; -webkit-text-stroke: #bcc0dd; background-color: #683dfb; background-color: rgba(104, 61, 251, 0.078)}
-    p.p12 {margin: 0.0px 0.0px 14.0px 0.0px; font: 15.0px 'Helvetica Neue'; color: #683dfb; -webkit-text-stroke: #683dfb}
-    p.p13 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 13.0px 'Helvetica Neue'; color: #585e6d; -webkit-text-stroke: #585e6d}
-    li.li9 {margin: 0.0px 0.0px 6.0px 0.0px; font: 15.0px 'Helvetica Neue'; color: #bcc0dd; -webkit-text-stroke: #bcc0dd}
-    li.li10 {margin: 0.0px 0.0px 6.0px 0.0px; font: 15.0px 'Helvetica Neue'; color: #683dfb; -webkit-text-stroke: #683dfb}
-    li.li11 {margin: 0.0px 0.0px 6.0px 0.0px; font: 15.0px 'Helvetica Neue'; color: #bcc0dd; -webkit-text-stroke: #683dfb}
-    span.s1 {font-kerning: none}
-    span.s2 {font-kerning: none; color: #dbddec; -webkit-text-stroke: 0px #dbddec}
-    span.s3 {font: 15.0px Menlo; font-kerning: none}
-    span.s4 {-webkit-text-stroke: 0px #000000}
-    span.s5 {color: #bcc0dd; -webkit-text-stroke: 0px #000000}
-    span.s6 {font-kerning: none; color: #bcc0dd; -webkit-text-stroke: 0px #bcc0dd}
-    span.s7 {font-kerning: none; color: #683dfb; -webkit-text-stroke: 0px #683dfb}
-    span.s8 {font-kerning: none; -webkit-text-stroke: 0px #bcc0dd}
-    span.s9 {color: #dbddec; -webkit-text-stroke: 0px #000000}
-    ul.ul1 {list-style-type: disc}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — ViewshotAI</title>
+<meta name="description" content="Privacy policy for the ViewshotAI Chrome extension. No servers, no accounts, no analytics — screenshots stay in your browser.">
+<style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --bg:#0e0f1a; --surface:#14161f; --surface2:#191b26; --border:#232637;
+    --text:#e2e4f0; --muted:#8b92a8; --dim:#5e6580; --accent:#7c5cfc; --accent2:#a78bfa; --blue:#4285F4;
+  }
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--bg);color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px}
+
+  header{
+    border-bottom:1px solid var(--border);
+    background:
+      radial-gradient(700px 300px at 15% -40%,rgba(124,92,252,.22),transparent 65%),
+      radial-gradient(600px 300px at 90% 140%,rgba(66,133,244,.16),transparent 60%);
+    padding:56px 0 44px;
+  }
+  .brand{display:flex;align-items:center;gap:14px;margin-bottom:24px}
+  .brand-mark{
+    width:46px;height:46px;border-radius:12px;flex-shrink:0;
+    background:linear-gradient(135deg,var(--accent),var(--blue));
+    display:flex;align-items:center;justify-content:center;font-size:22px;
+    box-shadow:0 8px 24px rgba(124,92,252,.35);
+  }
+  .brand-name{font-size:20px;font-weight:700;color:#fff;letter-spacing:-.02em}
+  h1{font-size:38px;line-height:1.15;letter-spacing:-.03em;font-weight:700;color:#fff}
+  .eff{color:var(--dim);font-size:14px;margin-top:14px}
+
+  .tldr{
+    margin:38px 0 8px;padding:22px 24px;border-radius:14px;
+    background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--accent);
+  }
+  .tldr h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--accent2);margin-bottom:10px;font-weight:700}
+  .tldr p{color:var(--text);font-size:15.5px}
+  .tldr p+p{margin-top:10px}
+
+  main{padding:14px 0 80px}
+  section{margin-top:44px;scroll-margin-top:24px}
+  h2.sec{font-size:22px;letter-spacing:-.02em;font-weight:700;color:#fff;margin-bottom:6px}
+  h2.sec .num{color:var(--dim);font-weight:600;margin-right:10px;font-size:18px}
+  h3{font-size:16px;font-weight:600;color:#fff;margin:22px 0 6px}
+  p{color:var(--muted);margin-top:10px}
+  p strong,li strong{color:var(--text);font-weight:600}
+  a{color:var(--accent2);text-decoration:none;border-bottom:1px solid rgba(167,139,250,.3)}
+  a:hover{border-bottom-color:var(--accent2)}
+  code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13.5px;
+    background:var(--surface2);border:1px solid var(--border);border-radius:5px;padding:1px 6px;color:#c7cbe0;
+  }
+  ul{margin:12px 0 0 0;padding:0;list-style:none}
+  li{color:var(--muted);padding:9px 0 9px 20px;position:relative;border-bottom:1px solid rgba(35,38,55,.6)}
+  li:last-child{border-bottom:0}
+  li::before{content:'';position:absolute;left:2px;top:19px;width:5px;height:5px;border-radius:50%;background:var(--dim)}
+
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:22px 24px;margin-top:16px}
+  .card h3{margin-top:0}
+  .kv{display:grid;grid-template-columns:126px 1fr;gap:6px 16px;margin-top:12px;font-size:15px}
+  .kv dt{color:var(--dim);font-weight:600}
+  .kv dd{color:var(--muted)}
+
+  table{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px}
+  th{text-align:left;color:var(--dim);font-size:11.5px;text-transform:uppercase;letter-spacing:.07em;
+     padding:9px 12px;border-bottom:1px solid var(--border);font-weight:700}
+  td{padding:12px;border-bottom:1px solid rgba(35,38,55,.7);color:var(--muted);vertical-align:top}
+  td:first-child{white-space:nowrap}
+  td code{background:transparent;border:0;padding:0;color:var(--accent2)}
+
+  footer{border-top:1px solid var(--border);padding:30px 0 50px;color:var(--dim);font-size:14px;text-align:center}
+  footer a{color:var(--dim);border-bottom-color:transparent}
+  footer a:hover{color:var(--muted)}
+
+  @media(max-width:620px){
+    h1{font-size:30px}
+    header{padding:40px 0 32px}
+    .kv{grid-template-columns:1fr;gap:2px}
+    .kv dt{margin-top:8px}
+    td:first-child{white-space:normal}
+  }
+</style>
 </head>
 <body>
-<p class="p1"><span class="s1">📸</span></p>
-<p class="p2"><span class="s1"><b>ViewshotAI</b></span></p>
-<h1 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 28.0px 'Helvetica Neue'; color: #ffffff; -webkit-text-stroke: #ffffff"><span class="s1"><b>Privacy Policy</b></span></h1>
-<p class="p4"><span class="s1">Effective date: April 12, 2026</span></p>
-<p class="p5"><span class="s1">ViewshotAI ("the Extension") is a Chrome browser extension that captures full-page screenshots and provides AI-powered analysis features. Your privacy is important to us. This policy explains what data is collected, how it is used, and how it is stored.</span></p>
-<h2 style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Helvetica Neue'; color: #dbddec; -webkit-text-stroke: #dbddec"><span class="s1"><b>1. Data We Collect and Store</b></span></h2>
-<p class="p7"><span class="s1"><b>Screenshots</b><b></b></span></p>
-<p class="p5"><span class="s1">All screenshots you capture are stored </span><span class="s2"><b>locally on your device</b></span><span class="s1"> using your browser's IndexedDB and chrome.storage.local. Screenshots never leave your device unless you explicitly choose to share them (see Section 3).</span></p>
-<p class="p7"><span class="s1"><b>API Keys</b><b></b></span></p>
-<p class="p5"><span class="s1">If you choose to use AI features or the sharing feature, you may provide API keys (Anthropic API key and/or ImgBB API key). These keys are stored locally on your device via </span><span class="s3">chrome.storage.sync</span><span class="s1">, which may sync across your signed-in Chrome browsers through your Google account. We do not have access to your API keys.</span></p>
-<p class="p7"><span class="s1"><b>Usage Statistics</b><b></b></span></p>
-<p class="p5"><span class="s1">The Extension tracks a simple screenshot counter (total count, daily count, and timestamps) stored locally via </span><span class="s3">chrome.storage.sync</span><span class="s1">. This data is used solely to display statistics in the extension popup and is never transmitted to any server.</span></p>
-<p class="p7"><span class="s1"><b>Gallery Metadata</b><b></b></span></p>
-<p class="p5"><span class="s1">Thumbnail images, page titles, URLs, and timestamps of your captured screenshots are stored locally via </span><span class="s3">chrome.storage.local</span><span class="s1"> to power the gallery feature. This data remains on your device.</span></p>
-<h2 style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Helvetica Neue'; color: #dbddec; -webkit-text-stroke: #dbddec"><span class="s1"><b>2. Data We Do Not Collect</b></span></h2>
-<p class="p8"><span class="s1">We do </span><span class="s2"><b>not</b></span><span class="s1"> collect, store, or transmit any personal information, browsing history, cookies, or analytics data to our own servers. We have no servers. All data stays on your device.</span></p>
-<h2 style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Helvetica Neue'; color: #dbddec; -webkit-text-stroke: #dbddec"><span class="s1"><b>3. Third-Party Services</b></span></h2>
-<p class="p5"><span class="s1">The Extension integrates with two optional third-party APIs. These are only used when you explicitly provide your own API keys and trigger the relevant feature:</span></p>
-<p class="p7"><span class="s1"><b>Anthropic API (Claude)</b><b></b></span></p>
-<ul class="ul1">
-  <li class="li9"><span class="s4"></span><span class="s1">Used for: AI summary generation, key info highlights, text extraction (OCR), and Q&amp;A.</span></li>
-  <li class="li9"><span class="s4"></span><span class="s1">Data sent: Page text content and/or screenshot image data are sent directly from your browser to the Anthropic API.</span></li>
-  <li class="li9"><span class="s4"></span><span class="s1">When: Only when you have configured an Anthropic API key and a screenshot capture or analysis is triggered.</span></li>
-  <li class="li10"><span class="s5"></span><span class="s6">Privacy policy: <a href="https://www.anthropic.com/privacy"><span class="s7">anthropic.com/privacy</span></a></span></li>
-</ul>
-<p class="p7"><span class="s1"><b>ImgBB API</b><b></b></span></p>
-<ul class="ul1">
-  <li class="li9"><span class="s4"></span><span class="s1">Used for: Uploading screenshots to generate a shareable link.</span></li>
-  <li class="li9"><span class="s4"></span><span class="s1">Data sent: The screenshot image is uploaded to ImgBB's servers.</span></li>
-  <li class="li9"><span class="s4"></span><span class="s1">When: Only when you click the "Share" button in the viewer and have configured an ImgBB API key.</span></li>
-  <li class="li9"><span class="s4"></span><span class="s1">Note: Shared images are hosted on ImgBB's servers and may be accessible via the generated link. Uploaded images expire after 30 days.</span></li>
-  <li class="li11"><span class="s4"></span><span class="s8">Privacy policy: <a href="https://imgbb.com/privacy"><span class="s7">imgbb.com/privacy</span></a></span></li>
-</ul>
-<h2 style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Helvetica Neue'; color: #dbddec; -webkit-text-stroke: #dbddec"><span class="s1"><b>4. Data Sharing</b></span></h2>
-<p class="p5"><span class="s1">We do </span><span class="s2"><b>not</b></span><span class="s1"> sell, trade, rent, or otherwise share your data with any third parties. Data is only sent to the third-party services listed above when you explicitly initiate those features.</span></p>
-<h2 style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Helvetica Neue'; color: #dbddec; -webkit-text-stroke: #dbddec"><span class="s1"><b>5. Permissions Explained</b></span></h2>
-<p class="p5"><span class="s1">The Extension requests the following Chrome permissions:</span></p>
-<ul class="ul1">
-  <li class="li9"><span class="s9"><b></b></span><span class="s2"><b>activeTab</b></span><span class="s1"> — To capture a screenshot of the currently active tab.</span></li>
-  <li class="li9"><span class="s9"><b></b></span><span class="s2"><b>tabs</b></span><span class="s1"> — To access the current tab's URL and title for display purposes.</span></li>
-  <li class="li9"><span class="s9"><b></b></span><span class="s2"><b>scripting</b></span><span class="s1"> — To inject the content script that measures page dimensions and handles scroll-based capture.</span></li>
-  <li class="li9"><span class="s9"><b></b></span><span class="s2"><b>storage</b></span><span class="s1"> — To save your settings, API keys, and gallery data locally.</span></li>
-  <li class="li9"><span class="s9"><b></b></span><span class="s2"><b>unlimitedStorage</b></span><span class="s1"> — To store full-resolution screenshots locally without hitting browser storage limits.</span></li>
-  <li class="li9"><span class="s9"><b></b></span><span class="s2"><b>downloads</b></span><span class="s1"> — To enable PNG and PDF download of your screenshots.</span></li>
-  <li class="li9"><span class="s9"><b></b></span><span class="s2"><b>host_permissions (&lt;all_urls&gt;)</b></span><span class="s1"> — Required to capture screenshots and inject the content script on any webpage you visit.</span></li>
-</ul>
-<h2 style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Helvetica Neue'; color: #dbddec; -webkit-text-stroke: #dbddec"><span class="s1"><b>6. Data Retention</b></span></h2>
-<p class="p5"><span class="s1">Screenshots and gallery data are stored locally until you delete them via the gallery's delete function. API keys are stored until you remove them from the settings panel. The Extension does not automatically delete or expire any locally stored data.</span></p>
-<h2 style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Helvetica Neue'; color: #dbddec; -webkit-text-stroke: #dbddec"><span class="s1"><b>7. Children's Privacy</b></span></h2>
-<p class="p5"><span class="s1">The Extension is not directed at children under the age of 13. We do not knowingly collect any personal information from children.</span></p>
-<h2 style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Helvetica Neue'; color: #dbddec; -webkit-text-stroke: #dbddec"><span class="s1"><b>8. Changes to This Policy</b></span></h2>
-<p class="p5"><span class="s1">We may update this Privacy Policy from time to time. Changes will be reflected in the "Effective date" at the top of this page. Continued use of the Extension after changes constitutes acceptance of the updated policy.</span></p>
-<h2 style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Helvetica Neue'; color: #dbddec; -webkit-text-stroke: #dbddec"><span class="s1"><b>9. Contact</b></span></h2>
-<p class="p5"><span class="s1">If you have questions or concerns about this Privacy Policy, please contact us at:</span></p>
-<p class="p12"><span class="s2"><b>Email:</b></span><span class="s6"> </span><span class="s1">tanil09@gmail.com</span><span class="s6"><br>
-</span><span class="s2"><b>GitHub:</b></span><span class="s6"><span class="Apple-converted-space"> </span></span></p>
-<p class="p13"><span class="s1">ViewshotAI · Privacy Policy · Last updated April 12, 2026</span></p>
+
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <div class="brand-mark">📸</div>
+      <div class="brand-name">ViewshotAI</div>
+    </div>
+    <h1>Privacy Policy</h1>
+    <div class="eff">Effective date: 9 August 2026 · Applies to ViewshotAI v1.0.3 and later</div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="tldr">
+    <h2>The short version</h2>
+    <p>ViewshotAI has no servers, no accounts and no analytics. Your screenshots are stored in your own browser and stay there.</p>
+    <p>An image leaves your device in exactly two situations, both of which you trigger yourself and both of which use <strong>your own</strong> API key: pressing <strong>Analyse</strong> sends it to Anthropic, and pressing <strong>Share</strong> uploads it to ImgBB. Nothing is routed through infrastructure operated by the developer, because none exists.</p>
+  </div>
+
+  <main>
+
+    <section>
+      <h2 class="sec"><span class="num">1</span>What the extension stores, and where</h2>
+      <p>Everything below is stored on your own device by your browser. None of it is transmitted to the developer.</p>
+
+      <div class="card">
+        <h3>Screenshots</h3>
+        <p>Captured images are written to your browser's local storage (<code>IndexedDB</code> and <code>chrome.storage.local</code>). They remain there until you delete them from the gallery or clear your browser data.</p>
+      </div>
+
+      <div class="card">
+        <h3>API keys</h3>
+        <p>If you choose to use the AI or sharing features, the keys you enter are saved via <code>chrome.storage.sync</code>. That is Chrome's own storage, which may sync between browsers where you are signed in to the same Google account. The developer has no access to these keys and no way to read them.</p>
+      </div>
+
+      <div class="card">
+        <h3>Gallery metadata</h3>
+        <p>For each screenshot the extension stores a thumbnail, the page title, the page URL and a timestamp, so the gallery can list them. Stored locally via <code>chrome.storage.local</code>.</p>
+      </div>
+
+      <div class="card">
+        <h3>Usage counters</h3>
+        <p>A simple count of how many screenshots you have taken in total, today and this week, used only to show statistics in the popup. Stored locally via <code>chrome.storage.sync</code> and never transmitted anywhere.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="sec"><span class="num">2</span>What is not collected</h2>
+      <p>The extension does not collect, store or transmit personal information, browsing history, cookies, location, authentication credentials, or usage analytics to any server operated by the developer. There is no such server, no backend, no telemetry and no account system.</p>
+      <p>Page content is read only while a capture that you started is running, and only to measure the page, scroll it and stitch the resulting image. It is not retained beyond the screenshot itself, and it is not sent anywhere.</p>
+    </section>
+
+    <section>
+      <h2 class="sec"><span class="num">3</span>Optional third-party services</h2>
+      <p>Two integrations can send data off your device. Both are off by default, both require you to supply your own API key, and both only run when you press the corresponding button.</p>
+
+      <div class="card">
+        <h3>Anthropic API (Claude)</h3>
+        <dl class="kv">
+          <dt>Used for</dt><dd>AI summary, key info extraction, text extraction (OCR) and Q&amp;A</dd>
+          <dt>Data sent</dt><dd>The screenshot image, plus any question you type, sent directly from your browser to Anthropic</dd>
+          <dt>Triggered by</dt><dd>Pressing <strong>Analyse</strong>, or asking a question in the analysis tab</dd>
+          <dt>Whose key</dt><dd>Yours. Usage is billed to your own Anthropic account at Anthropic's rates.</dd>
+          <dt>Their policy</dt><dd><a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">anthropic.com/legal/privacy</a></dd>
+        </dl>
+      </div>
+
+      <div class="card">
+        <h3>ImgBB</h3>
+        <dl class="kv">
+          <dt>Used for</dt><dd>Uploading a screenshot to produce a shareable link</dd>
+          <dt>Data sent</dt><dd>The screenshot image</dd>
+          <dt>Triggered by</dt><dd>Pressing <strong>Share</strong> in the viewer</dd>
+          <dt>Whose key</dt><dd>Yours, from a free ImgBB account</dd>
+          <dt>Note</dt><dd>Anyone with the generated link can view the image. Uploads expire after 30 days.</dd>
+          <dt>Their policy</dt><dd><a href="https://imgbb.com/privacy" target="_blank" rel="noopener">imgbb.com/privacy</a></dd>
+        </dl>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="sec"><span class="num">4</span>Data sharing and sale</h2>
+      <p>Your data is never sold, rented, traded or shared. It is not used for advertising, profiling, credit assessment or lending purposes, and it is not used for any purpose unrelated to the extension's single function. Data reaches the two services in section 3 only when you explicitly trigger those features.</p>
+    </section>
+
+    <section>
+      <h2 class="sec"><span class="num">5</span>Permissions, and why each one is needed</h2>
+      <table>
+        <tr><th>Permission</th><th>Why it is required</th></tr>
+        <tr><td><code>activeTab</code></td><td>To capture the tab you are looking at when you click the icon or press the shortcut.</td></tr>
+        <tr><td><code>tabs</code></td><td>To read the title and URL of the captured tab for the gallery listing, and to open the viewer in a new tab.</td></tr>
+        <tr><td><code>scripting</code></td><td>To inject the routine that measures the page height and scrolls it step by step during a capture.</td></tr>
+        <tr><td><code>storage</code></td><td>To save screenshots, gallery entries, settings and your API keys locally.</td></tr>
+        <tr><td><code>unlimitedStorage</code></td><td>Full-page screenshots are large; without this the gallery would silently start losing them.</td></tr>
+        <tr><td><code>&lt;all_urls&gt;</code></td><td>A screenshot tool cannot know in advance which sites you will want to capture, so it must be able to run on any page you choose.</td></tr>
+      </table>
+    </section>
+
+    <section>
+      <h2 class="sec"><span class="num">6</span>Retention and deletion</h2>
+      <p>Nothing expires on its own. Screenshots and gallery entries stay until you delete them individually or use <strong>Clear all</strong> in the gallery. API keys stay until you clear them in settings. Removing the extension from Chrome deletes all of its locally stored data.</p>
+      <p>Images you uploaded through the Share feature live on ImgBB and are outside the extension's control; ImgBB expires them after 30 days.</p>
+    </section>
+
+    <section>
+      <h2 class="sec"><span class="num">7</span>Children</h2>
+      <p>ViewshotAI is not directed at children under 13, and no personal information is knowingly collected from them.</p>
+    </section>
+
+    <section>
+      <h2 class="sec"><span class="num">8</span>Changes to this policy</h2>
+      <p>If this policy changes, the effective date at the top of the page is updated. Because the extension has no servers and no account system, changes here will generally reflect changes in which optional third-party services are available, rather than changes in what is collected.</p>
+    </section>
+
+    <section>
+      <h2 class="sec"><span class="num">9</span>Contact</h2>
+      <p>Questions about this policy, or about anything the extension does, can go to <a href="mailto:tanil09@gmail.com">tanil09@gmail.com</a>.</p>
+    </section>
+
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">ViewshotAI — Privacy Policy — last updated 9 August 2026</div>
+</footer>
+
 </body>
 </html>
